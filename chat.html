@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat 💜</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔝 HEADER -->
+<div class="header">
+    ⬅ <span onclick="goHome()">Back</span>
+
+    <img id="profilePic" class="dp" src="https://via.placeholder.com/40">
+
+    <span id="chatName">My Person 💜</span>
+
+    <button onclick="changeName()">✏️</button>
+    <button onclick="document.getElementById('bgInput').click()">🎨</button>
+    <button onclick="document.getElementById('dpInput').click()">👤</button>
+</div>
+
+<!-- 📂 Hidden Inputs -->
+<input type="file" id="bgInput" hidden accept="image/*" onchange="setBackground(event)">
+<input type="file" id="dpInput" hidden accept="image/*" onchange="setProfile(event)">
+
+<!-- 💬 CHAT AREA -->
+<div id="chatBox" class="chat-box"></div>
+
+<!-- ✍️ INPUT -->
+<div class="input-area">
+    <input type="text" id="message" placeholder="Type message...">
+    <button onclick="sendMessage()">➤</button>
+</div>
+
+<!-- ❤️ QUICK ACTION -->
+<button class="heart-btn" onclick="missYou()">❤️ Missing You</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
